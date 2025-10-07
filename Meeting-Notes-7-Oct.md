@@ -25,4 +25,6 @@ Summarises key action points afterwards.
 Leads the meetings with Niall.
 Helps keep everyone on track during weekly meetings.
 
+### This week: CC - Abby, SM - Ike, Sec - Guoda, Chair - Ed.
+
 Note: Tasks for the upcoming week are already assigned in the Teams channel. 
