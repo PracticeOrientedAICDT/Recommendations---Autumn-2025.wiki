@@ -1,11 +1,15 @@
 ## Code Flow ([source](https://dev.to/couchcamote/git-branching-name-convention-cch)):
 
+There are various types of branches we will use. These are detailed in the following table:
+
 | Branch | Description | Merges into |
 | --- | --- | --- |
 | temp | Temporary branches for experimentation or features (see below) | dev or master |
 | dev | Development branch, this is our working branch | test |
 | test | Code ready for testing | master |
 | master | Main branch, this is our final solution and should only contain working and tested code! | N/A |
+
+The dev, test and master branches are permanent and protected within our repository. The temporary (temp) branches will serve many purposes, and the conventions for these are detailed in the next section. To merge into the development or main branches will require a merge/pull request (TBC) and a review and approval from another member of the team.
 
 The main flow of our code will be:
 
@@ -30,6 +34,7 @@ Type options:
 * `experimental` - new features or ideas, playing around, not specifically to use but may be
 * `merging` - optional branch for resolving merge conflicts
 
+The overall flow for all our branches will follow:
 ```mermaid
 flowchart LR
     dev --> id1([feature]) --> id6([merging]) --> dev --> id2([bugfix]) --> dev --> id3([experimental]) --> dev --> test --> master --> id4([hotfix]) --> id7([merging]) --> master --> id5([release]) --> master
