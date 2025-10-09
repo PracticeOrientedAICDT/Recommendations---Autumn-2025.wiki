@@ -43,7 +43,7 @@ flowchart LR
 ## Commit messages
 We follow the ["Conventional Commits 1.0.0"](https://www.conventionalcommits.org/en/v1.0.0/) specification.
 
-They will follow the following structure:
+Commits will follow the following structure:
 
 ```
 <type>[optional scope]: <description>
