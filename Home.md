@@ -6,6 +6,8 @@
 
 
 ## 📚 Literature Review
+* [YouTube 2016 paper](https://static.googleusercontent.com/media/research.google.com/en/pubs/archive/45530.pdf)
 * [[The Netflix Recommender System 2015]]
 * [[Existing datasets, models and environments]]
 * [[Netflix - Foundation Model for Personalized Recommendation 2025]]
+* [[Amazon's approach]]
