@@ -22,9 +22,15 @@
 * https://github.com/recommenders-team/recommenders
     * Includes: LightFM, SASRec (transformer), etc
 * LensKit https://lenskit.org/ 
-* SlateQ (RL) – 
+* SlateQ (RL) [paper](https://www.cs.toronto.edu/~cebly/Papers/SlateQ_IJCAI_2019.pdf) – 
     * article describing implementing SlateQ in RecSim: https://medium.com/analytics-vidhya/slateq-a-scalable-algorithm-for-slate-recommendation-problems-735a1c24458c 
      * GitHub associated: https://github.com/ShishirKumar93/SlateQ 
-* SlateWolpertinger (RL) – https://github.com/Asr419/rl_wolpertinger 
+* SlateWolpertinger (RL): [paper 1](https://dl.acm.org/doi/10.1145/3733241), [paper 2](https://dl.acm.org/doi/abs/10.1145/3604915.3608843)
+    * GitHub: https://github.com/Asr419/rl_wolpertinger 
 * BERT4Rec – Sequential – Predict next item in same category?
 * CLIP – multimodal (image-text)
+* SASRec (Self-Attentive Sequential Recommendation) - see [paper](https://arxiv.org/pdf/1808.09781)
+    * Sequential recommendation: predict next user action, using previous actions
+    * Model has transformer architecture: embedding layer, self-attention blocks, residual connections, dropout (randomly turn off neurons, helps with overfitting) etc
+* Collaborative Filtering – see [here](https://towardsdatascience.com/recommender-systems-a-complete-guide-to-machine-learning-models-96d3f94ea748/) for explanation
+* Matrix Factorisation
