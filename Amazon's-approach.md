@@ -1,4 +1,4 @@
-### [Amazon.com recommendations(2008)](https://ieeexplore.ieee.org/document/1167344)
+### [Amazon.com recommendations (2008)](https://ieeexplore.ieee.org/document/1167344)
 
 
 
