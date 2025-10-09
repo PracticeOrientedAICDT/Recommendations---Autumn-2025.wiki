@@ -39,3 +39,24 @@ The overall flow for all our branches will follow:
 flowchart LR
     dev --> id1([feature]) --> id6([merging]) --> dev --> id2([bugfix]) --> dev --> id3([experimental]) --> dev --> test --> master --> id4([hotfix]) --> id7([merging]) --> master --> id5([release]) --> master
 ```
+
+## Commit messages
+We follow the ["Conventional Commits 1.0.0"](https://www.conventionalcommits.org/en/v1.0.0/) specification.
+
+They will follow the following structure:
+
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+```
+
+Type options:
+* fix - patch bugs
+* feat - introduces new features
+* docs - related to documentation
+* others (see [here](https://www.conventionalcommits.org/en/v1.0.0/) )
+
+
