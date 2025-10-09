@@ -16,7 +16,7 @@
 ## Environments (for RL)
 * RecSim: https://arxiv.org/abs/1909.04847 https://github.com/google-research/recsim 
 
-## Models
+## Models/Methods
 * https://github.com/NVIDIA-Merlin/Transformers4Rec
 * https://github.com/lyst/lightfm
 * https://github.com/recommenders-team/recommenders
