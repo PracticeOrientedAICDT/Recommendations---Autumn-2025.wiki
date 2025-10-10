@@ -18,3 +18,4 @@
 
 ## 🐞 Coding Best Practices
 * [[Our Approach]]
+* [[A guide to git]]
