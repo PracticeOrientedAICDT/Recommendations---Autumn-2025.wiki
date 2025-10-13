@@ -1,0 +1,7 @@
+[Link to the paper.](https://arxiv.org/pdf/2408.06883)
+
+**DMSG -** a generative framework based on diffusion models for prompt-conditioned slate generation. DMSG learns high-dimensional structural patterns and generates coherent, diverse slates directly from natural language prompts. This framework addresses settings where **historical user data is unavailable.** 
+
+They employ diffusion models (DMs) to sample coherent and diverse slates from a learned distribution, conditioned on a prompt. DMs excel at modelling complex structures in high-dimensional spaces and generating diverse, high quality outputs. This novel application of DMs eliminates the need for explicit combinatorial optimisation. Instead, the model learns the implicit structure of desirable slates form the data, enabling direct generation of items sets directly from prompts.
+
+**Results -** they evaluated MNSG in two tasks: 1. music playlist generation, 2. e-commerce bundle creation. Improvements: 12% in accuracy, 17% in NDCG, high-quality recommendations with BertScore of 0.8. To **validate** this, A/B testing was conducted resulting in 13% reduction in duplicated recommendations and 7% increase in active user interactions.
