@@ -1,6 +1,6 @@
 ## 📄 Find our meeting notes here:
-* 7 Oct [[Meeting Notes 7 Oct]]
 * 10 Oct [[Meeting Notes 10 Oct]]
+* 7 Oct [[Meeting Notes 7 Oct]]
 
 ***
 
