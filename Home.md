@@ -6,6 +6,7 @@
 
 
 ## 📚 Literature Review
+* [[Prompt-to-Slate: Diffusion Models for Prompt-Conditioned Slate Generation, Spotify, 2025]]
 * [[Beyond Greedy Ranking: Slate Optimisation via List‐CVAE]]
 * [[The Netflix Recommender System 2015]]
 * [[Existing datasets, models and environments]]
