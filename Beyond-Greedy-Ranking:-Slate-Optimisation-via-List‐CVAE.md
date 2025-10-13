@@ -1,4 +1,5 @@
-[Link to the paper](https://openreview.net/pdf?id=r1xX42R5Fm)
+[Link to the paper](https://openreview.net/pdf?id=r1xX42R5Fm), 2019
+
 **CVAE -** List Conditional Variational Auto-Encoders, which learns the joint distribution of documents on the slate conditioned on user responses, and directly generates full slates. As of 2019 outperforms popular ranking methods consistently on various data.
 
 Usual approach is *ranking model + candidate generation model*, CVAE combines the two steps into one. **How is it different?** Optimality can be defined as a desired user response vector on the slate. Solving the slate recommendation problem by direct slate generation differs from ranking because -  1. The entire slate is used as a training example instead of single documents, preserving numerous biases encoded into the slate that might influence user responses, 2. it does not assume that more relevant documents should necessarily be put in earlier positions in the slate at serving time. This model directly generates slates, taking into account all the relevant biases learned through training.
