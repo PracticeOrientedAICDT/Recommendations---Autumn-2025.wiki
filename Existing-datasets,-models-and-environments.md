@@ -12,6 +12,8 @@
     * Ratings: https://figshare.com/articles/dataset/Flixster-dataset_zip/5677741?file=9928717 
 * IMDB database:
     * https://www.kaggle.com/datasets/krishnanshverma/imdb-movies-dataset 
+* IMDB User Ratings:
+    * https://ieee-dataport.org/open-access/imdb-users-ratings-dataset
 
 ## Environments (for RL)
 * RecSim: https://arxiv.org/abs/1909.04847 https://github.com/google-research/recsim 
