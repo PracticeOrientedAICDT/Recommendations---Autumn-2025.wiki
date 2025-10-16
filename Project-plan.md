@@ -8,7 +8,7 @@ On the 16th of October we defined our research question to be:
 Flow digram for the sub-questions and areas arising from this question:
 
 ```mermaid
-flowchart TB
+flowchart LR
     id1(**What is the best slate making model for creating varied and relevant slates?**) --> Evaluation & id2(Building models)
     Evaluation --> id3(Can we measure variety?) & id4(Can we measure relevance to the user?) & id5(How do we work out which model is _best_?)
     id2(Building models) --> id6(Use IMDB Database) & id7(Potential models) & id8(Categories of slates)
