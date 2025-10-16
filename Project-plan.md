@@ -21,9 +21,8 @@ flowchart TB
 
 The models will build will populate the following matrix
 
-|                      | Categories of model |
-| -------------------- | ------------------- |
-| Potential models     | Similarity          | Nearest-neighbour | Top-K |
-| Matrix Factorisation | Abby - week 4       |  |  |
-| BERT4Rec             | Ike  - week 4       |  |  |
-| CLIP                 |                     |  |  |
+| Model / Category     | Similarity | Nearest-neighbour | Top-K |
+| -------------------- | ------------------- | --- | --- |
+| Matrix Factorisation | Y | N | N |
+| BERT4Rec             | Y | N | N |
+| CLIP                 | N | N | N |
