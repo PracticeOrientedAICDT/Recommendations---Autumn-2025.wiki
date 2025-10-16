@@ -19,7 +19,7 @@ flowchart TB
 
 ### Building models
 
-The models will build will populate the following matrix
+The models we will build will populate the following matrix
 
 | Model / Category     | Similarity | Nearest-neighbour | Top-K |
 | -------------------- | ------------------- | --- | --- |
