@@ -3,8 +3,14 @@
 * 10 Oct [[Meeting Notes 10 Oct]]
 * 7 Oct [[Meeting Notes 7 Oct]]
 
+
 ***
 
+## Project planning
+* [[Project plan]]
+
+
+***
 
 ## 📚 Literature Review
 * [[Prompt‐to‐Slate: Diffusion Models for Prompt‐Conditioned Slate Generation, Spotify, 2025]]
