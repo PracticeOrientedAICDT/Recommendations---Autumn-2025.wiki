@@ -1,3 +1,5 @@
+Important note - most of these are offline metrics as we may not have time to a/b test with real users
+
 ## 1. **Precision@K**
 - **Meaning:** Measures how many of the top-K recommended items are actually relevant to the user.
 - **Example:** If 4 out of the top 10 recommended movies were actually liked, Precision@10 = 0.4.
