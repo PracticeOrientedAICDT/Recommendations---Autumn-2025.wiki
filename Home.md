@@ -19,6 +19,8 @@
 * [[Existing datasets, models and environments]]
 * [[Netflix - Foundation Model for Personalized Recommendation 2025]]
 * [[Amazon's approach]]
+* [[Evaluation metrics we can use]]
+
 
 
 *** 
