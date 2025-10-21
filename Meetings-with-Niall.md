@@ -1,33 +1,45 @@
+## Wednesday Oct22
+
+Our BIG questions: What is the best slate making model? + How do we compare different models?
+
+**Questions:**
+
+* What evaluation metrics (Gini, NDCG, item response theory). 
+* Stakeholders issues?
+* What does Niall think about our plan? Our plan: zoo of models + offline evaluation + (possibly evaluate with people from our cohort). Main focus: Prompt-to-Slate Diffusion Model.
+* How should a cold start look? What assumptions can we make about cold starts to make it easier?
+
+
 ## Friday 9:30am Oct10
 
-Questions:
+**Questions:**
 
-What does success look like?
+* What does success look like?
 
-How would you approach this ?
+* How would you approach this ?
 
-Is search important too?
+* Is search important too?
 
-Where / when do you see the most churn?
+* Where / when do you see the most churn?
 
-UI?
+* UI?
 
-Do you think we should add things like movie synopsis / images / directors / actors to the dataset?
+* Do you think we should add things like movie synopsis / images / directors / actors to the dataset?
 
-Is movie lens a good route to go down? 
+* Is movie lens a good route to go down? 
 
-Can you explain the user journey from thew user and stakeholder Pov
+* Can you explain the user journey from thew user and stakeholder Pov
 
-List of stakeholders
+* List of stakeholders
 
-What are we missing?
+* What are we missing?
 
 
 
-Ideas to Discuss:
+**Ideas to Discuss:**
 
-Transformers
+* Transformers
 
-Just getting recommendations from ChatGPT
+* Just getting recommendations from ChatGPT
 
 
