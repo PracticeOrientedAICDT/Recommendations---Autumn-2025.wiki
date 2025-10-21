@@ -26,3 +26,11 @@ The models we will build will populate the following matrix
 | Matrix Factorisation | Y | N | N |
 | BERT4Rec             | Y | N | N |
 | CLIP                 | N | N | N |
+
+### Dataset to use
+
+Initial model development (16th Oct - present)
+* Movie lens 1m dataset
+
+Later development
+* Collated LetterBox dataset (being built by Ed)
