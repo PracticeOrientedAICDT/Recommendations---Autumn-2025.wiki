@@ -9,20 +9,6 @@ Our BIG questions: What is the best slate making model? + How do we compare diff
 * What does Niall think about our plan? Our plan: zoo of models + offline evaluation + (possibly evaluate with people from our cohort). Main focus: Prompt-to-Slate Diffusion Model.
 * How should a cold start look? What assumptions can we make about cold starts to make it easier?
 
-
-Meeting notes:
-Simulation environments:
-* RecSim, RecSimEngy - probabilistic
-* RecGym - RL
-* MarsGym - ?
-Something Niall things we should look at, we should check if we can use these and if they align with our objectives
-e.g. creating synthetic histories
-
-Ideas of simulation would be good - but Niall isn't specifying how these should work
-Maybe simulating user profiles
-
-
-
 ## Friday 9:30am Oct10
 
 **Questions:**
