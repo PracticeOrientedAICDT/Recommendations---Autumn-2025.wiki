@@ -15,15 +15,17 @@
 ***
 
 ## 📚 Literature Review
+Collections:
+* [[Existing datasets, models and environments]]
+* [[Evaluation metrics we can use]]
+
+Specific papers/models:
+* [[Netflix - Foundation Model for Personalized Recommendation 2025]]
+* [[Amazon's approach]]
 * [[Prompt‐to‐Slate: Diffusion Models for Prompt‐Conditioned Slate Generation, Spotify, 2025]]
 * [[Beyond Greedy Ranking: Slate Optimisation via List‐CVAE]]
 * [[The Netflix Recommender System 2015]]
-* [[Existing datasets, models and environments]]
-* [[Netflix - Foundation Model for Personalized Recommendation 2025]]
-* [[Amazon's approach]]
-* [[Evaluation metrics we can use]]
-
-
+* [[Matrix Factorization Techniques for Recommender Systems 2009]]
 
 *** 
 
