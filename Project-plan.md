@@ -30,7 +30,7 @@ The models we will build will populate the following matrix
 ### Dataset to use
 
 Initial model development (16th Oct - present)
-* [MovieLens 1M Dataset](https://grouplens.org/datasets/movielens/)
+* [MovieLens 1M Dataset](https://grouplens.org/datasets/movielens/1m/)
 
 Later development
 * Collated LetterBox dataset (being built by Ed)
