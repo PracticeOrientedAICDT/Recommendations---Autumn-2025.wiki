@@ -25,7 +25,7 @@ Specific papers/models:
 * [[Prompt‐to‐Slate: Diffusion Models for Prompt‐Conditioned Slate Generation, Spotify, 2025]]
 * [[Beyond Greedy Ranking: Slate Optimisation via List‐CVAE]]
 * [[The Netflix Recommender System 2015]]
-* [[Matrix Factorization Techniques for Recommender Systems 2009]]
+* [[The Netflix Prize Winning Model(s) 2009]]
 
 *** 
 
