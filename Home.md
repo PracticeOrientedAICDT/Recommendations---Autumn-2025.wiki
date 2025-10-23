@@ -1,4 +1,4 @@
-📄 [[Meetings with Niall]]
+📄 [[Questions for Niall]]
 
 ## 📄 Find our meeting notes here:
 * 14th Oct [[Meeting Notes 14 Oct]]
