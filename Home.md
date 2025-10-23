@@ -18,6 +18,7 @@
 Collections:
 * [[Existing datasets, models and environments]]
 * [[Evaluation metrics we can use]]
+* [[IRT, Latent Variable Models, Persona‐based exploration & Popularity Inclusion]]
 
 Specific papers/models:
 * [[Netflix - Foundation Model for Personalized Recommendation 2025]]
