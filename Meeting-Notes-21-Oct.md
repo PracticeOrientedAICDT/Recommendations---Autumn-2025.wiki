@@ -1,6 +1,6 @@
 Updates:
-* Abby is working on building a matrix factorisation based slate making model.
-* Ike is working on Bert4rec.
+* Abby is working on building a matrix factorisation based slate making model. [[[Project plan](https://github.com/PracticeOrientedAICDT/Recommendations---Autumn-2025/wiki/Project-plan)]]
+* Ike is working on Bert4rec. [[[Project plan](https://github.com/PracticeOrientedAICDT/Recommendations---Autumn-2025/wiki/Project-plan)]]
 * Ed has made a list of metrics we could use to evaluate our slates [[Evaluation metrics we can use]]
 * Guoda has looked into topics suggested by the lecturers during the previous meeting -> [[IRT, Latent Variable Models, Persona‐based exploration & Popularity Inclusion]]. 
 
