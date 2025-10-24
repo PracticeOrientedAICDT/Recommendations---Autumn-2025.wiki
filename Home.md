@@ -2,7 +2,8 @@
 [[Questions for Niall]]
 
 ## 📄 Find our meeting notes here:
-* 22nd Oct [[Meeting Notes 22nd Oct w/ Niall]]
+* 24th Oct [Meeting Notes 24 Oct]
+* 22nd Oct [Meeting Notes 22nd Oct w/ Niall]
 * 21st Oct [[Meeting Notes 21 Oct]]
 * 16th Oct [[Meeting Notes 16 Oct]]
 * 14th Oct [[Meeting Notes 14 Oct]]
