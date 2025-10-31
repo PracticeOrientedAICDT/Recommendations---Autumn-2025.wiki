@@ -32,6 +32,7 @@ Specific papers/models:
 * [[Beyond Greedy Ranking: Slate Optimisation via List‐CVAE]]
 * [[The Netflix Recommender System 2015]]
 * [[The Netflix Prize Winning Model 2009]]
+* [[Matrix Factorisation Algorithms]]
 
 *** 
 
