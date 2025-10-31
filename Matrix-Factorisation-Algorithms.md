@@ -24,15 +24,21 @@ Process:
 ### Non-Negative Matrix Factorisation (NMF)
 Factorises R by requiring that R, U and V all have no negative elements. 
 
-Process [[4](https://www.geeksforgeeks.org/machine-learning/non-negative-matrix-factorization/)]:
+Process [[2](https://www.geeksforgeeks.org/machine-learning/non-negative-matrix-factorization/)]:
 1. Initialization: Start with random non-negative values for U and V.
 2. Iterative Update: Modify W and H to minimize the difference between R and U x V.
 3. Stopping Criteria: The process stops when either the reconstruction error stabilizes or a set number of iterations is reached.
 
-SKlearn NMF based on: [[2](https://www.jstage.jst.go.jp/article/transfun/E92.A/3/E92.A_3_708/_article)] [[3](https://direct.mit.edu/neco/article-abstract/23/9/2421/7699/Algorithms-for-Nonnegative-Matrix-Factorization?redirectedFrom=fulltext)]
+#### SKlearn NMF 
+
+Refs: 
+* [[3](https://scikit-learn.org/stable/modules/decomposition.html#nmf)]
+* [[4](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.NMF.html)]
+* [[5](https://www.jstage.jst.go.jp/article/transfun/E92.A/3/E92.A_3_708/_article)] 
+* [[6](https://direct.mit.edu/neco/article-abstract/23/9/2421/7699/Algorithms-for-Nonnegative-Matrix-Factorization?redirectedFrom=fulltext)]
+
+Uses a Coordinate Descent solver [[7](https://www.researchgate.net/publication/220241471_Fast_Local_Algorithms_for_Large_Scale_Nonnegative_Matrix_and_Tensor_Factorizations)] and frobenius beta loss (i.e. the divergence between R and U.V) [[6](https://direct.mit.edu/neco/article-abstract/23/9/2421/7699/Algorithms-for-Nonnegative-Matrix-Factorization?redirectedFrom=fulltext)] to minimise by default.
+
 
 ### Alternating Least Squares (ALS)
-Works by alternating between optimising the item matrix (V) and the user matrix (U), while fixing the other matrix, until convergence is reached. [[1](https://medium.com/@eliasah/deep-dive-into-matrix-factorization-for-recommender-systems-from-basics-to-implementation-79e4f1ea1660)] [[5](https://web.stanford.edu/~rezab/classes/cme323/S15/notes/lec14.pdf)]
-
-
-### 
+Works by alternating between optimising the item matrix (V) and the user matrix (U), while fixing the other matrix, until convergence is reached. [[1](https://medium.com/@eliasah/deep-dive-into-matrix-factorization-for-recommender-systems-from-basics-to-implementation-79e4f1ea1660)] [[8](https://web.stanford.edu/~rezab/classes/cme323/S15/notes/lec14.pdf)]
