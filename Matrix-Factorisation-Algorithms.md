@@ -7,6 +7,7 @@ Here we explore differences between Matrix Factorisation algorithms
 1. Handles sparsity well
 2. Performs dimensionality reduction
 3. Can provide interpretable latent factors
+
 Challenges and Considerations:
 1. Cold start problem for new users or items
 2. Requires careful hyperparameter tuning
