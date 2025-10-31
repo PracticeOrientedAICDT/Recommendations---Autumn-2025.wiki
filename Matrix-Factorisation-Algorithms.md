@@ -32,10 +32,9 @@ Process [[2](https://www.geeksforgeeks.org/machine-learning/non-negative-matrix-
 #### SKlearn NMF 
 
 Refs: 
-* [[3](https://scikit-learn.org/stable/modules/decomposition.html#nmf)]
-* [[4](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.NMF.html)]
-* [[5](https://www.jstage.jst.go.jp/article/transfun/E92.A/3/E92.A_3_708/_article)] 
-* [[6](https://direct.mit.edu/neco/article-abstract/23/9/2421/7699/Algorithms-for-Nonnegative-Matrix-Factorization?redirectedFrom=fulltext)]
+* SKLearn NMF documentation [[3](https://scikit-learn.org/stable/modules/decomposition.html#nmf)]
+* SKLearn NMF user guide [[4](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.NMF.html)]
+* SKLearn NMF based on: [[5](https://www.jstage.jst.go.jp/article/transfun/E92.A/3/E92.A_3_708/_article)] and [[6](https://direct.mit.edu/neco/article-abstract/23/9/2421/7699/Algorithms-for-Nonnegative-Matrix-Factorization?redirectedFrom=fulltext)]
 
 Uses a Coordinate Descent solver [[7](https://www.researchgate.net/publication/220241471_Fast_Local_Algorithms_for_Large_Scale_Nonnegative_Matrix_and_Tensor_Factorizations)] and frobenius beta loss (i.e. the divergence between R and U.V) [[6](https://direct.mit.edu/neco/article-abstract/23/9/2421/7699/Algorithms-for-Nonnegative-Matrix-Factorization?redirectedFrom=fulltext)] to minimise by default.
 
