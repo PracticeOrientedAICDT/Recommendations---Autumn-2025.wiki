@@ -1,3 +1,8 @@
+## Next meeting
+* What do YOU use to evaluate slates. What is YOUR success metric?
+* How does Amazon get user profiles?
+
+
 ## Wednesday Oct22
 
 Our BIG questions: What is the best slate making model? + How do we compare different models?
