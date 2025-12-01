@@ -26,7 +26,7 @@ Factorises R by requiring that R, U and V all have no negative elements.
 
 Process [[2](https://www.geeksforgeeks.org/machine-learning/non-negative-matrix-factorization/)]:
 1. Initialization: Start with random non-negative values for U and V.
-2. Iterative Update: Modify W and H to minimize the difference between R and U x V.
+2. Iterative Update: Modify U and V to minimize the difference between R and U x V.
 3. Stopping Criteria: The process stops when either the reconstruction error stabilizes or a set number of iterations is reached.
 
 ### Alternating Least Squares (ALS)
