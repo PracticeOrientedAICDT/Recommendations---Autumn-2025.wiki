@@ -62,4 +62,4 @@ Type options:
 ## Code Style
 We will follow the code styles outlined in the [PEP8 Style Guide for Python Code](https://peps.python.org/pep-0008/).
 
-In order to enforce this, we have a ruff pipeline which will help us with linting (Draft TBC).
+In order to enforce this, we have a ruff pipeline which will help us with linting.
